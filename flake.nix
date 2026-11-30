@@ -25,7 +25,7 @@
     };
 
     sing-box-ref1nd = {
-      url = "github:reF1nd/sing-box/v1.14.2-reF1nd";
+      url = "github:reF1nd/sing-box/v1.14.6-reF1nd";
       flake = false;
     };
   };

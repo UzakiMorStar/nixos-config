@@ -28,6 +28,10 @@
       url = "github:reF1nd/sing-box/v1.14.6-reF1nd";
       flake = false;
     };
+
+    deepseek-harness = {
+      url = "github:moraxyc/deepseek-harness.nix";
+    };
   };
 
   outputs = {
@@ -37,6 +41,7 @@
     sidra,
     sops-nix,
     concat,
+    deepseek-harness,
     ...
   } @ inputs: {
     formatter.x86_64-linux = nixpkgs.legacyPackages.x86_64-linux.alejandra;
@@ -47,6 +52,7 @@
       modules = [
         ./configuration.nix
         sops-nix.nixosModules.sops
+        deepseek-harness.nixosModules.default
         home-manager.nixosModules.home-manager
         {
           home-manager.useGlobalPkgs = true;

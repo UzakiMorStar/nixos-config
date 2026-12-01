@@ -53,12 +53,10 @@
     bat
     stockfish
     en-croissant
-    claude-code
     tsukimi
     protonplus
     ariang
     wl-clipboard
-    cc-switch
     blender
     qq
     hmcl
@@ -66,6 +64,7 @@
     payload-dumper-go
     inputs.concat.packages.${pkgs.stdenv.hostPlatform.system}.default
     inputs.sidra.packages.${pkgs.stdenv.hostPlatform.system}.default
+    inputs.deepseek-harness.packages.${pkgs.stdenv.hostPlatform.system}.dsh-desktop
     (pkgs.callPackage ./packages/kzzi-light.nix {})
     (pkgs.callPackage ./packages/kzzi-battery.nix {})
     (pkgs.callPackage ./packages/startfacetracker.nix {})

@@ -15,5 +15,6 @@
     ./modules/system/user.nix
     ./modules/system/nix.nix
     ./modules/system/services.nix
+    ./modules/system/dsh.nix
   ];
 }

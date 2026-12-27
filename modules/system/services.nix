@@ -8,8 +8,10 @@
   };
 
   virtualisation.docker.enable = true;
-  #virtualisation.virtualbox.host.enable = true;
-  users.extraGroups.vboxusers.members = ["morstar"];
+  virtualisation.libvirtd.enable = true;
+  users.users.morstar.extraGroups = ["libvirtd"];
+
+  programs.virt-manager.enable = true;
 
   programs.wireshark = {
     enable = true;

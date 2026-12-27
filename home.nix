@@ -62,8 +62,6 @@
     hmcl
     jdk8
     payload-dumper-go
-    inputs.concat.packages.${pkgs.stdenv.hostPlatform.system}.default
-    inputs.sidra.packages.${pkgs.stdenv.hostPlatform.system}.default
     inputs.deepseek-harness.packages.${pkgs.stdenv.hostPlatform.system}.dsh-desktop
     (pkgs.callPackage ./packages/kzzi-light.nix {})
     (pkgs.callPackage ./packages/kzzi-battery.nix {})

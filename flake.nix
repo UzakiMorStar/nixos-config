@@ -9,21 +9,11 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    sidra = {
-      url = "github:wimpysworld/sidra";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-
     sops-nix = {
       url = "github:Mic92/sops-nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     
-    concat = {
-      url = "github:jub0t/Concat";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-
     sing-box-ref1nd = {
       url = "github:reF1nd/sing-box/v1.14.6-reF1nd";
       flake = false;
@@ -38,9 +28,7 @@
     self,
     nixpkgs,
     home-manager,
-    sidra,
     sops-nix,
-    concat,
     deepseek-harness,
     ...
   } @ inputs: {

@@ -62,6 +62,7 @@
     hmcl
     jdk8
     payload-dumper-go
+    amethyst-mod-manager
     inputs.deepseek-harness.packages.${pkgs.stdenv.hostPlatform.system}.dsh-desktop
     (pkgs.callPackage ./packages/kzzi-light.nix {})
     (pkgs.callPackage ./packages/kzzi-battery.nix {})

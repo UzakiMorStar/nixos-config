@@ -23,6 +23,7 @@
     enable = true;
     remotePlay.openFirewall = true;
     dedicatedServer.openFirewall = true;
+    protontricks.enable = true;
   };
 
   programs.obs-studio.enable = true;
